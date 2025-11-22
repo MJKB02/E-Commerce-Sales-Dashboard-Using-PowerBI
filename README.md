@@ -107,7 +107,5 @@ Built visuals showing customer satisfaction levels, enhanced with gender-based b
 ---
 
 ## 👨‍💻 Author
-**Author:** Project Owner
-
-This README has been fully recreated with original wording and contains no external GitHub references or links.
+**Author:** JAY
 
